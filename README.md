@@ -9,6 +9,8 @@ I'm a BCA graduate passionate about software development and building practical 
 - 💡 Interested in backend development and modern web technologies.
 - 🎯 Looking for opportunities as a Java Full Stack Developer.
 
+---
+
 ### 🛠️ Tech Stack & Tools
 
 **Programming Languages**
@@ -27,67 +29,57 @@ I'm a BCA graduate passionate about software development and building practical 
 **Backend Development**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/Advanced_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Advanced Java](https://img.shields.io/badge/Advanced_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Tools**
+**Tools & Technologies**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-
- 🚀 My Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Hospital Management System | Hospital management and CRUD operations | Java, Spring Boot, MySQL |
-| WOLF – Web-Oriented Learning Framework | Web-based learning project | Web Technologies |
-| MedCare Application | Healthcare website | HTML, CSS, Bootstrap |
-
 ---
 
-📊 GitHub Statistics
+### 🚀 Featured Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=junedwarsi16-alt&show_icons=true&theme=tokyonight)
+**1. Hospital Management System**
+- A Java-based application for managing hospital operations.
+- Includes CRUD operations and database integration.
+- Technologies: Java, Spring Boot, MySQL.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=junedwarsi16-alt&layout=compact&theme=tokyonight)
+**2. WOLF – Web-Oriented Learning Framework**
+- A web-based learning project.
+- Focuses on web development and learning management.
 
----
-
- 🤝 Connect With Me
-
-- GitHub: https://github.com/junedwarsi16-alt
-- LinkedIn: Add your LinkedIn URL here
-
----
+**3. MedCare Application**
+- A healthcare-related web application.
+- Features a responsive frontend design.
+- Technologies: HTML, CSS, Bootstrap.
 
 ---
 
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=junedwarsi16-alt&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junedwarsi16-alt&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=junedwarsi16-alt&show_icons=true&theme=tokyonight&hide_border=true" alt="Mohammed Juned's GitHub Stats"/>
 </p>
-
----
-
-### 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=junedwarsi16-alt&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junedwarsi16-alt&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 ---
 
-### 📈 Contribution Graph
+### 🤝 Connect With Me
 
-[![Juned's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=junedwarsi16-alt&theme=tokyo-night&hide_border=true)](https://github.com/junedwarsi16-alt)
+- 💻 GitHub: [junedwarsi16-alt](https://github.com/junedwarsi16-alt)
+- 💼 LinkedIn: Add your LinkedIn profile URL
 
+---
 
+⭐ Thanks for visiting my profile! Feel free to explore my repositories.
