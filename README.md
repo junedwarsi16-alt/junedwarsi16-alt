@@ -73,12 +73,11 @@ I'm a BCA graduate passionate about software development and building practical 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junedwarsi16-alt&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
----
-
 ### 🤝 Connect With Me
 
+- 💼 LinkedIn: [Mohammed Juned Shaikh](https://www.linkedin.com/in/mohammed-juned-shaikh/)
 - 💻 GitHub: [junedwarsi16-alt](https://github.com/junedwarsi16-alt)
-- 💼 LinkedIn: Add your LinkedIn profile URL
+
 
 ---
 
