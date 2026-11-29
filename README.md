@@ -67,4 +67,27 @@ I'm a BCA graduate passionate about software development and building practical 
 
 ---
 
-⭐ Thanks for visiting my profile!
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=junedwarsi16-alt&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junedwarsi16-alt&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
+
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=junedwarsi16-alt&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+### 📈 Contribution Graph
+
+[![Juned's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=junedwarsi16-alt&theme=tokyo-night&hide_border=true)](https://github.com/junedwarsi16-alt)
+
+
