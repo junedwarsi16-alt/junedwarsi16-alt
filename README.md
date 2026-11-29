@@ -9,11 +9,6 @@ I'm a BCA graduate passionate about software development and building practical 
 - 💡 Interested in backend development and modern web technologies.
 - 🎯 Looking for opportunities as a Java Full Stack Developer.
 
----
-
-### 🛠️ Tech Stack
-
-
 ### 🛠️ Tech Stack & Tools
 
 **Programming Languages**
